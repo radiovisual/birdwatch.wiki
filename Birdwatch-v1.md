@@ -3,7 +3,7 @@
 > Get and cache raw tweets from one or more specific twitter feeds. 
 > *Optionally filter the tweets by hashtag!*
 
-**If you would like to contribute to Birdwatch and help speed up it's development, pull requests and issues are welcomed**
+**If you would like to contribute to Birdwatch and help speed up development, pull requests and issues are welcomed**
 
 Birdwatch will help you grab tweets from specific twitter accounts, and cache the tweets on your server, 
 thus avoiding any request limits set by the Twitter API, and giving you more control over the data that is saved.
